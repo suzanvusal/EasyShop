@@ -1,0 +1,4 @@
+<<aba vancu mah maile k k pade yo repo bata>>
+fresh ec2 bata start garey.
+ssh to the server. - ubuntu on ec2
+then git cloned the project- then installed the docker and k
