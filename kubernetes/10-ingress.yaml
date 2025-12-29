@@ -23,7 +23,7 @@ spec:
     - easyshop.letsdeployit.com
     secretName: easyshop-tls
   rules:
-  - host: easyshop.letsdeployit.com
+  - host: "18.225.55.89.nip.io"
     http:
       paths:
       - path: /
